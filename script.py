@@ -12,9 +12,9 @@ def getAllValues():
 def allelesAvalibility(d , r):
     # d + r = 1 (in percents!)
     if d == '':
-        r = float(d) - 1
+        d = abs(float(r) - 1)
     elif r == '':
-        d = float(r) - 1
+        r = abs(float(d) - 1)
     return d , r 
 
 def evaluateRemainingValues(d , r): 
