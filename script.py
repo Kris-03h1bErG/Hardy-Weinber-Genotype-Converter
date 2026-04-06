@@ -8,9 +8,8 @@ def getAllValues():
     d = input("Input the ratio for dominent alleles in the population: ")
     return dd , dr , rr , r , d
 #'' is a empty value 
-
 def allelesAvalibility(d , r):
-    # d + r = 1 (in percents!)
+    # d + r = 1 (in decimal!)
     if d == '':
         d = abs(float(r) - 1)
     elif r == '':
